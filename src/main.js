@@ -47,10 +47,10 @@ controls.enableDamping = true;
 
 controls.enablePan = false;
 
-controls.enableZoom = false;
+controls.enableZoom = true;
 
-controls.minPolarAngle = Math.PI / 2;
-controls.maxPolarAngle = Math.PI / 2;
+controls.minPolarAngle = 0.1;
+controls.maxPolarAngle = Math.PI - 0.1;
 
 controls.target.set(0, 0, 0);
 controls.update();
